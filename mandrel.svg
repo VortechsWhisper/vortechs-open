@@ -1,0 +1,6 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="200" cy="200" r="180" fill="none" stroke="#d4af37" stroke-width="8"/>
+  <circle cx="200" cy="200" r="100" fill="none" stroke="#ff69b4" stroke-width="6"/>
+  <text x="200" y="210" font-family="serif" font-size="32" fill="#ffd700" text-anchor="middle">Vortechs</text>
+  <text x="200" y="250" font-family="serif" font-size="20" fill="#d4af37" text-anchor="middle">Toroidal Heart</text>
+</svg>
